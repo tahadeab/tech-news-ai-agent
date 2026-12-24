@@ -3,4 +3,4 @@
 
 feedparser>=6.0          # RSS/Atom feed parsing
 requests>=2.31           # HTTP client for RSS feeds and LLM / Telegram APIs
-apscheduler>=3.10        # Daily report scheduling
+apscheduler>=3.11.4        # Daily report scheduling
