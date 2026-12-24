@@ -1,20 +1,22 @@
-# Tech News AI Agent ≡ƒñû
+![Project banner](docs/banner.svg)
+
+# Tech News AI Agent Γëí╞Æ├▒├╗
 
 [![CI](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/ci.yml)
 
 **Author: taha deab**
 
-> ≡ƒô░ An autonomous AI agent built with Python that fetches the latest technology articles from configurable RSS feeds, summarizes them using an LLM API, formats them into a polished daily report, and delivers it automatically via a Telegram Bot.
+> Γëí╞Æ├┤Γûæ An autonomous AI agent built with Python that fetches the latest technology articles from configurable RSS feeds, summarizes them using an LLM API, formats them into a polished daily report, and delivers it automatically via a Telegram Bot.
 
 **Features at a glance:**
 
-- ≡ƒîì **Fully bilingual** ΓÇö supports Arabic, English, or both languages simultaneously
-- ≡ƒôí **Multi-source RSS aggregation** ΓÇö TechCrunch, The Verge, Wired, Ars Technica, Hacker News (fully customizable)
-- ≡ƒºá **LLM-powered summarization** ΓÇö parallel processing (6x faster) with an analytical daily overview
-- ≡ƒô¿ **Telegram delivery** ΓÇö auto-split long reports to respect Telegram's 4096-character limit
-- ≡ƒùô **Daily scheduling** ΓÇö runs automatically every day at a configurable time
-- ≡ƒöæ **Keyword filtering** ΓÇö include/exclude articles by keyword for a personalized digest
-- ≡ƒÄ¿ **Local report archives** ΓÇö beautiful HTML reports (RTL for Arabic, LTR for English) + Markdown copies
+- Γëí╞Æ├«├¼ **Fully bilingual** ╬ô├ç├╢ supports Arabic, English, or both languages simultaneously
+- Γëí╞Æ├┤├¡ **Multi-source RSS aggregation** ╬ô├ç├╢ TechCrunch, The Verge, Wired, Ars Technica, Hacker News (fully customizable)
+- Γëí╞Æ┬║├í **LLM-powered summarization** ╬ô├ç├╢ parallel processing (6x faster) with an analytical daily overview
+- Γëí╞Æ├┤┬┐ **Telegram delivery** ╬ô├ç├╢ auto-split long reports to respect Telegram's 4096-character limit
+- Γëí╞Æ├╣├┤ **Daily scheduling** ╬ô├ç├╢ runs automatically every day at a configurable time
+- Γëí╞Æ├╢├ª **Keyword filtering** ╬ô├ç├╢ include/exclude articles by keyword for a personalized digest
+- Γëí╞Æ├ä┬┐ **Local report archives** ╬ô├ç├╢ beautiful HTML reports (RTL for Arabic, LTR for English) + Markdown copies
 
 ---
 
@@ -49,7 +51,7 @@ The agent runs a daily pipeline of four stages:
 
 | Value | Result |
 |-------|--------|
-| `"both"` *(default)* | A single Telegram report combining Arabic ≡ƒç╕≡ƒçª and English ≡ƒç¼≡ƒçº, plus two separate local files (`_ar` and `_en`) |
+| `"both"` *(default)* | A single Telegram report combining Arabic Γëí╞Æ├ºΓòòΓëí╞Æ├º┬¬ and English Γëí╞Æ├º┬╝Γëí╞Æ├º┬║, plus two separate local files (`_ar` and `_en`) |
 | `"Arabic"` | A fully Arabic report |
 | `"English"` | A fully English report |
 
@@ -59,24 +61,24 @@ The agent runs a daily pipeline of four stages:
 
 ```
 tech_news_agent/
-Γö£ΓöÇΓöÇ main.py              # Main entry point (scheduler / --once / --setup-bot)
-Γö£ΓöÇΓöÇ config.json          # Fully customizable configuration file
-Γö£ΓöÇΓöÇ rss_collector.py     # RSS feed collection and keyword filtering
-Γö£ΓöÇΓöÇ llm_summarizer.py    # LLM API summarization (parallel, 6x faster)
-Γö£ΓöÇΓöÇ report_formatter.py  # Report formatting (Markdown / HTML / Telegram)
-Γö£ΓöÇΓöÇ telegram_sender.py   # Telegram Bot delivery with error handling
-Γö£ΓöÇΓöÇ scheduler.py         # Daily scheduling via APScheduler
-Γö£ΓöÇΓöÇ test_agent.py        # Comprehensive test suite
-Γö£ΓöÇΓöÇ requirements.txt     # Python dependencies
-Γö£ΓöÇΓöÇ LICENSE              # MIT License
-ΓööΓöÇΓöÇ reports/             # Generated reports (created automatically)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç main.py              # Main entry point (scheduler / --once / --setup-bot)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç config.json          # Fully customizable configuration file
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç rss_collector.py     # RSS feed collection and keyword filtering
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç llm_summarizer.py    # LLM API summarization (parallel, 6x faster)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç report_formatter.py  # Report formatting (Markdown / HTML / Telegram)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç telegram_sender.py   # Telegram Bot delivery with error handling
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç scheduler.py         # Daily scheduling via APScheduler
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç test_agent.py        # Comprehensive test suite
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç requirements.txt     # Python dependencies
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç LICENSE              # MIT License
+╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç reports/             # Generated reports (created automatically)
 ```
 
 ---
 
 ## Prerequisites
 
-- **Python 3.10** or later ΓÇö [python.org](https://www.python.org/downloads/)
+- **Python 3.10** or later ╬ô├ç├╢ [python.org](https://www.python.org/downloads/)
 
 ---
 
@@ -124,12 +126,12 @@ Any service compatible with the OpenAI Chat Completions API works (OpenAI, Groq,
 
 ### 3. Telegram Bot
 
-**Step 1** ΓÇö Create a new bot via [@BotFather](https://t.me/BotFather):
+**Step 1** ╬ô├ç├╢ Create a new bot via [@BotFather](https://t.me/BotFather):
 
 1. Open [@BotFather](https://t.me/BotFather) and send `/newbot`
 2. Choose a name; BotFather will give you a `bot_token`
 
-**Step 2** ΓÇö Set the chat ID interactively:
+**Step 2** ╬ô├ç├╢ Set the chat ID interactively:
 
 ```bash
 python3 main.py --setup-bot
@@ -152,8 +154,8 @@ This tool asks you to send a message to your bot, then automatically writes the 
 
 **Usage examples:**
 
-- `include: ["AI", "machine learning"]` ΓÇö a digest focused on artificial intelligence only
-- `exclude: ["sponsored", "review"]` ΓÇö skip promotional posts and product reviews
+- `include: ["AI", "machine learning"]` ╬ô├ç├╢ a digest focused on artificial intelligence only
+- `exclude: ["sponsored", "review"]` ╬ô├ç├╢ skip promotional posts and product reviews
 
 ### 5. Scheduling
 
@@ -175,7 +177,7 @@ This tool asks you to send a message to your bot, then automatically writes the 
 python3 main.py --once
 ```
 
-Executes a full cycle immediately (collect ΓåÆ filter ΓåÆ summarize ΓåÆ format ΓåÆ save). If `bot_token` and `chat_id` are empty, Telegram delivery is skipped and the report is saved locally only ΓÇö perfect for testing.
+Executes a full cycle immediately (collect ╬ô├Ñ├å filter ╬ô├Ñ├å summarize ╬ô├Ñ├å format ╬ô├Ñ├å save). If `bot_token` and `chat_id` are empty, Telegram delivery is skipped and the report is saved locally only ╬ô├ç├╢ perfect for testing.
 
 ### Mode 2: Continuous mode with daily scheduling
 
@@ -237,7 +239,7 @@ Reports are saved in the `reports/` directory:
 | `report_YYYY-MM-DD_en.html` | English report with LTR layout |
 | `report_YYYY-MM-DD_en.md` | English report in Markdown |
 
-With `language: "both"`, a single bilingual Telegram report (≡ƒç╕≡ƒçª Arabic + ≡ƒç¼≡ƒçº English) is sent and automatically split into chunks that never exceed Telegram's 4096-character limit.
+With `language: "both"`, a single bilingual Telegram report (Γëí╞Æ├ºΓòòΓëí╞Æ├º┬¬ Arabic + Γëí╞Æ├º┬╝Γëí╞Æ├º┬║ English) is sent and automatically split into chunks that never exceed Telegram's 4096-character limit.
 
 ---
 
@@ -247,7 +249,7 @@ With `language: "both"`, a single bilingual Telegram report (≡ƒç╕≡ƒçª
 |---------|----------|
 | `llm.api_key is not configured` | Add your API key to `config.json` |
 | Telegram error 400 | Run `python3 main.py --setup-bot` to fix the `chat_id` |
-| Messages exceeding 4096 chars | Handled automatically ΓÇö no action needed |
+| Messages exceeding 4096 chars | Handled automatically ╬ô├ç├╢ no action needed |
 | An RSS source fails | Verify the URL in a browser; some feeds require a custom User-Agent |
 | Summaries show "Summary unavailable" | Double-check `base_url`, `api_key`, and the model name |
 | Scheduled run does not send | Ensure `scheduler.enabled` is `true` and the process is still running (Ctrl+C kills it) |
@@ -262,4 +264,4 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 ## License
 
-This project is licensed under the **MIT License** ΓÇö see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** ╬ô├ç├╢ see the [LICENSE](LICENSE) file for details.
