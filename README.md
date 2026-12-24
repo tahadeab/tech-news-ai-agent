@@ -3,6 +3,7 @@
 # Tech News AI Agent 🤖
 
 [![CI](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/tech-news-ai-agent/actions/workflows/codeql.yml)
 
 **Author: taha deab**
 
