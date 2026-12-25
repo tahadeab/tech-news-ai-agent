@@ -18,6 +18,7 @@
 - 🗓 **Daily scheduling** — runs automatically every day at a configurable time
 - 🔑 **Keyword filtering** — include/exclude articles by keyword for a personalized digest
 - 🎨 **Local report archives** — beautiful HTML reports (RTL for Arabic, LTR for English) + Markdown copies
+- 🧩 **Agent Skill package** — a portable `SKILL.md` version that runs inside any AI agent, with no API key needed for summaries (see [Use as an Agent Skill](#use-as-an-agent-skill))
 
 ---
 
@@ -31,6 +32,7 @@
 - [Running the Agent](#running-the-agent)
 - [Testing](#testing)
 - [Report Outputs](#report-outputs)
+- [Use as an Agent Skill](#use-as-an-agent-skill)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [License](#license)
@@ -241,6 +243,38 @@ Reports are saved in the `reports/` directory:
 | `report_YYYY-MM-DD_en.md` | English report in Markdown |
 
 With `language: "both"`, a single bilingual Telegram report (🇸🇦 Arabic + 🇬🇧 English) is sent and automatically split into chunks that never exceed Telegram's 4096-character limit.
+
+---
+
+## Use as an Agent Skill
+
+Want to run the digest **inside** an AI agent (Claude Code, Codex CLI, Cursor, OpenCode, or any SKILL.md-compatible agent) without managing a separate server, config file, or LLM API key? The `skill/tech-news-digest/` folder packages the same workflow as a portable skill:
+
+```text
+skill/tech-news-digest/
+├── SKILL.md                          # Instructions and triggers for the agent
+├── scripts/
+│   ├── fetch_news.py                 # RSS/Atom collector and filter (stdlib only)
+│   └── send_telegram.py              # Optional delivery via env-var bot token
+└── references/
+    ├── report-template.md            # Exact report structure
+    └── feeds-and-filters.md          # Custom feeds and keyword filters
+```
+
+How it works:
+
+1. The agent runs `scripts/fetch_news.py` to collect recent articles from RSS feeds. The script uses **only the Python standard library** — no `pip install` required.
+2. The agent itself writes the English and Arabic summaries and the highlights, so **no LLM API key is needed**.
+3. The result is saved as `tech-news-digest-YYYY-MM-DD.md` in the working directory.
+4. Optional: `scripts/send_telegram.py` delivers the file after splitting it to Telegram's message-size limit, using `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` environment variables (never stored in files).
+
+Install locally by copying the folder into your agent's skills directory (for example `~/.claude/skills/tech-news-digest/`), or upload the packaged zip to a skill marketplace. To try it without an agent:
+
+```bash
+cd skill/tech-news-digest
+python3 scripts/fetch_news.py --hours 24 --max 10 --output articles.json
+python3 scripts/send_telegram.py --help
+```
 
 ---
 

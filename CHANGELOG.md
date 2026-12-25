@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Portable Agent Skill package (`skill/tech-news-digest/`): `SKILL.md`, a standard-library-only RSS/Atom collector with keyword filters, an optional Telegram sender, and report/feed references. Summaries are written by the host agent, so no LLM API key is needed.
 - GitHub Actions CI workflow and grouped Dependabot configuration.
 - Security policy, issue/PR templates, and README status badges.
 
