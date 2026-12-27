@@ -9,6 +9,8 @@
 
 **Author: taha deab**
 
+> ⏱️ **In 30 seconds:** an autonomous Python agent that pulls RSS feeds, summarizes the news with an LLM, and delivers a bilingual (Arabic/English) daily report to Telegram. **Run it:** copy `config.example.json` → `config.json`, add your API key, then `python main.py`.
+
 > 📰 An autonomous AI agent built with Python that fetches the latest technology articles from configurable RSS feeds, summarizes them using an LLM API, formats them into a polished daily report, and delivers it automatically via a Telegram Bot.
 
 **Features at a glance:**
